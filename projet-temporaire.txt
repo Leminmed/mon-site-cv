@@ -1,0 +1,1 @@
+Ce fichier sert uniquement a montrer le retrait de la zone d'attente.
